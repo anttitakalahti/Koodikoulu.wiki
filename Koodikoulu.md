@@ -8,7 +8,7 @@ Avoimuus on toinen läpikantava teema koodauksessa. Sekä henkilökohtaisena ett
 
 > However, the personality trait most strongly correlated with programming ability was not introversion or conscientiousness, but openness: a trait that's related to being creative and imaginative. What's more, over time to the present day, openness has become a more important correlate of programming ability, while conscientiousness has become less important.
 
-Lisää ohjelmoinnista käytännössä.
+[Lisää ohjelmoinnista käytännössä](/anttitakalahti/Koodikoulu/wiki/Ohjelmoinnista).
 
 ## Skriptaus
 
