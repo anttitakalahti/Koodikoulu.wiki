@@ -4,6 +4,12 @@ Unix-filosofia korostaa pienten, yksinkertaisten, selkeiden, laajennettavien ja 
 
 Modulaarisuus ja rakenteellisuus (engl. Composability) on ajatus siitä, että kokonaisuus koostuu monista pienemmistä paloista. Legopalikka tarjoaa tyypillisesti ainakin kaksi rajapintaa ja siitä on helppo nähdä millaisia palikoita tähän voi kiinnittää. Sama ajatus on koodauksessakin 
 
+Avoimuus on toinen läpikantava teema koodauksessa. Sekä henkilökohtaisena että organisaatiollisena tavoitteena. Tässäkin on tietysti monta näkökulmaa, mutta itse olen viehättynyt siitä ajatuksesta että yhdessä tässä mennään ja että ei mulla oo tavoitteena tehdä mitään sellaista minkä voisin omistaa ja myydä kalliilla muille. Tuo ajatus siitä että töitä kyllä piisaa on näkynyt aika pitkään ja noita ohjelmia ja ohjelmointikieliä kehitellään avoimuuden hengessä ilman kaupallisia haaveita. Tätä avoimuuden hyvyyttä tukee myös [tutkimus](http://www.sciencedirect.com/science/article/pii/S0092656615300052). 
+
+> However, the personality trait most strongly correlated with programming ability was not introversion or conscientiousness, but openness: a trait that's related to being creative and imaginative. What's more, over time to the present day, openness has become a more important correlate of programming ability, while conscientiousness has become less important.
+
+Lisää ohjelmoinnista käytännössä.
+
 ## Skriptaus
 
 Skriptaus on ohjelmien automatisoitua käyttöä. Niin sanottu putkittaminen on yksi keskeisimpiä suunnitteluperiaatteita unix-filosofiassa. Yhden ohjelman tuloste menee toiseen ohjelmaan syötteeksi.
